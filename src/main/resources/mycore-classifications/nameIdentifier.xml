@@ -24,7 +24,7 @@
       <label xml:lang="en" text="LOC" />
       <label xml:lang="x-uri" text="https://id.loc.gov/authorities/names/" />
     </category>
-    <category ID="Wikidata">
+    <category ID="wikidata">
       <label xml:lang="de" text="Wikidata" />
       <label xml:lang="en" text="Wikidata" />
       <label xml:lang="x-uri" text="https://www.wikidata.org/wiki/" />
@@ -34,17 +34,17 @@
       <label xml:lang="en" text="ROR" />
       <label xml:lang="x-uri" text="https://ror.org/" />
     </category>
-    <category ID="ISNI">
+    <category ID="isni">
       <label xml:lang="de" text="ISNI" />
       <label xml:lang="en" text="ISNI" />
       <label xml:lang="x-uri" text="https://isni.org/isni/" />
     </category>
-    <category ID="FundRef">
+    <category ID="fundref">
       <label xml:lang="de" text="FundRef" />
       <label xml:lang="en" text="FundRef" />
       <label xml:lang="x-uri" text="https://search.crossref.org/funding?q=" />
     </category>
-    <category ID="OrgRef">
+    <category ID="orgref">
       <label xml:lang="de" text="OrgRef" />
       <label xml:lang="en" text="OrgRef" />
       <label xml:lang="x-uri" text="#" />
